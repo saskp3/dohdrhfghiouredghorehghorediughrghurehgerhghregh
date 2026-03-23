@@ -1,0 +1,2 @@
+vmess://4bc45485-c538-42be-995d-f481546bf1af@wddwwd-gothbreach-vless.hf.space:443?path=%2Fgoth-vmess&security=tls&encryption=aes-128-gcm&type=ws&sni=wddwwd-gothbreach-vless.hf.space#Goth-VMess-Crypto
+vless://4bc45485-c538-42be-995d-f481546bf1af@wddwwd-gothbreach-vless.hf.space:443?path=%2Fgoth-vless&security=tls&encryption=none&type=ws&sni=wddwwd-gothbreach-vless.hf.space#Goth-VLESS-WS
